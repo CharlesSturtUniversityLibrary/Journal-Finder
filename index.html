@@ -696,7 +696,7 @@
     </div>
   </div>
   <div class="header-right">
-    <div class="header-tag">Journal Finder<br>2026 Edition</div>
+    <div class="header-tag">Journal Finder<br>2027 agreement guidance</div>
     <button class="btn-about-trigger" id="keyTrigger" aria-label="Label key" aria-expanded="false" aria-controls="keyDrawer">Key</button>
     <button class="btn-about-trigger" id="aboutTrigger" aria-label="About this tool" aria-expanded="false" aria-controls="aboutDrawer">About &amp; Help</button>
   </div>
@@ -742,6 +742,7 @@
             <span class="aw">confidence.</span>
           </h1>
           <p>Check publishing eligibility for a journal you know, or explore journals by topic and rank.</p>
+          <p>Agreement results are shown for authors planning to submit or publish in 2027.</p>
           <div class="data-freshness">Data last refreshed: <strong><time id="homeDataDate" datetime="2026-10-28">28 October 2026</time></strong>. <a href="#" id="homeAboutLink">About the data</a></div>
         </div>
       </div>
@@ -940,6 +941,7 @@
       <h3>About the Charles Sturt University Journal Finder</h3>
       <p>The Charles Sturt University Journal Finder helps researchers and staff at Charles Sturt University identify journals that are free or discounted to publish in, and explore journals by quality ranking and field of research.</p>
       <p><strong>Data last updated:</strong> <time id="aboutDataDate" datetime="2026-10-28">28 October 2026</time>.</p>
+      <p><strong>2027 agreement guidance updated:</strong> <time datetime="2026-12-15">15 December 2026</time>. The underlying journal title data has not yet been refreshed for 2027.</p>
     </section>
 
     <section class="about-section">
@@ -958,7 +960,7 @@
       <h3>Data sources</h3>
       <ul>
         <li><strong>CAUL Open Access Agreements 2026</strong> — Publisher agreements negotiated by the Council of Australian University Libraries (CAUL) that allow Charles Sturt University-affiliated authors to publish open access at no cost or reduced cost. Updated periodically as agreements are renewed or added.</li>
-        <li><strong>Publisher-direct agreements</strong> — A small number of journals are included under agreements negotiated directly between Charles Sturt University and a publisher, outside of CAUL. Current publisher-direct agreements include <strong>BMJ</strong> (25 journals) and the <strong>Journal of Medical Microbiology</strong> (Microbiology Society). These are maintained manually by Charles Sturt University Library and may not appear in the CAUL title list.</li>
+        <li><strong>Publisher-direct agreements</strong> — Includes eligible <strong>BMJ</strong> titles. These are maintained manually by Charles Sturt University Library and may not appear in the CAUL title list.</li>
         <li><strong>Scimago Journal Rankings 2025</strong> — Journal quartile rankings (Q1–Q4) and Diamond Open Access status sourced from the SCImago Journal &amp; Country Rank portal, based on Scopus citation data.</li>
         <li><strong>CSU Journal Ranking List 2025</strong> — An internal Charles Sturt University ranking list maintained by the Division of Library Services, drawing on recognised ranking schemes including ABDC, CORE, and other discipline-specific sources. This list also provides <strong>FOR (Field of Research) codes</strong> — four-digit codes from the Australian Research Council (ARC) classification system — used to power the FOR code filter and Find Similar feature.</li>
         <li><strong>CAUL Title List (GitHub)</strong> — Journal homepage URLs are sourced from the <a href="https://github.com/CAUL-Office/CAUL_Title_List" target="_blank" rel="noopener noreferrer">CAUL Title List repository</a>, matched by ISSN. Not all journals have a recorded URL.</li>
@@ -969,14 +971,16 @@
 
     <section class="about-section">
       <h3>Journal type labels</h3>
-      <p>Each journal card shows whether the journal is <strong>Fully OA</strong> (Gold — all articles are open access, APC funded by the agreement) or <strong>Hybrid</strong> (a mix of open and closed articles; OA publishing is covered by the agreement). This distinction matters because some agreements only cover Hybrid journals, and Fully OA (Gold) journals under certain agreements have publication caps.</p>
+      <p><strong>Fully OA</strong> (Gold) journals make all articles open access. <strong>Hybrid</strong> journals publish both open access and subscription articles. Neither label tells you whether an article processing charge (APC) is covered. Check the journal’s agreement status and any cap warnings.</p>
 
-      <h3>Agreement cap warnings</h3>
-      <p>Some agreements impose a shared cap on the number of Gold OA articles that can be published across all CAUL institutions in a year. When funding is at risk, has been exhausted or is being treated as unavailable, a status badge appears on affected journal cards with a detailed explanation. Current capped agreements:</p>
+      <h3>2027 agreement changes and cap warnings</h3>
+      <p>Some agreements limit the number of articles they will fund. If a cap applies or agreement funding is unavailable, affected journal cards explain what this means for authors.</p>
       <ul>
-        <li><strong>Wiley Gold OA</strong> — CSU Library is treating agreement funding as unavailable for the remainder of 2026. A 20% APC discount may apply if alternative funding is available. Wiley hybrid journals are unaffected.</li>
+        <li><strong>Wiley Gold OA</strong> — The 2026 allocation is exhausted. For 2027, funding is subject to an annual cap; a possible submission cut-off has not been confirmed. Wiley hybrid journals are unaffected. See the <a href="https://caul.libguides.com/read-and-publish/wiley" target="_blank" rel="noopener noreferrer">CAUL Wiley agreement</a>.</li>
+        <li><strong>Taylor &amp; Francis Fully OA</strong> — APCs are not covered for submissions from 1 January 2027. If you submitted by 31 December 2026, check with the Library about transitional coverage. Eligible hybrid journals are unaffected. See the <a href="https://caul.libguides.com/read-and-publish/taylor-and-francis" target="_blank" rel="noopener noreferrer">CAUL Taylor &amp; Francis agreement</a>.</li>
       </ul>
       <p>The <strong>Springer Nature agreement is uncapped for 2026–2028</strong>. A forecast pool applies to certain Springer and Palgrave Open fully OA titles, but publishing does not cease if the pool's maximum threshold is reached. See the <a href="https://caul.libguides.com/read-and-publish/springer-nature" target="_blank" rel="noopener noreferrer">CAUL Springer Nature agreement information</a>.</p>
+      <p>From 1 January 2027, corresponding authors must use their institutional email address to be eligible for CAUL open access publishing agreements.</p>
       <p>Cap status is updated manually by Charles Sturt University Library by editing a configuration file (<code>config.json</code>). Always confirm with the Library before submitting to a capped journal. See the <a href="https://libguides.csu.edu.au/OpenAccess/readandpublish" target="_blank" rel="noopener noreferrer">OA Publishing Agreements guide</a> for current details.</p>
 
       <h3>Green OA policies</h3>
@@ -2137,11 +2141,12 @@ function copyShare(){ const link = updateURL(); copyText(link, 'Share link copie
 function copyJournal(r){
   if (!r) return;
   const agreementFunding = hasFundedCSUAgreement(r) ? 'Yes' : 'No';
+  const warning = getCapWarning(r);
   const t = [
     r['Journal Title'],
     r['Publisher Name'] ? 'Publisher: '+r['Publisher Name'] : '',
     'Free through CSU agreement: '+agreementFunding,
-    isAgreementFundingUnavailable(r) ? 'Wiley Gold agreement funding: unavailable for the remainder of 2026' : '',
+    warning ? warning.label : '',
     'CSU Rank: '+(r['CSU Rank']||'—'),
   ].filter(Boolean).join('\n');
   copyText(t, 'Journal details copied');

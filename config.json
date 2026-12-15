@@ -1,16 +1,22 @@
 {
   "_readme": "CSU Journal Finder — Agreement cap configuration. Edit this file and upload to GitHub to update cap warnings without touching index.html.",
-  "_last_updated": "2026-10-28",
+  "_last_updated": "2026-12-15",
   "_updated_by": "CSU Library",
   "data_last_updated": "28 October 2026",
   "data_last_updated_iso": "2026-10-28",
 
   "cap_warnings": {
     "Wiley|Fully Open Access": {
+      "status": "capped",
+      "label": "Wiley Gold OA — 2027 funding is capped",
+      "detail": "For 2027 publishing, eligible articles in fully open access journals may be covered while the annual allocation remains available. The 2026 allocation has been exhausted. A possible 2027 submission cut-off is not confirmed. Wiley hybrid journals are unaffected. Check current coverage before submitting.",
+      "link": "https://caul.libguides.com/read-and-publish/wiley"
+    },
+    "Taylor & Francis|Fully Open Access": {
       "status": "unavailable",
-      "label": "Wiley Gold OA — agreement funding unavailable",
-      "detail": "CSU Library is treating the 2026 Wiley allocation for fully open access (Gold) journals as unavailable for the remainder of 2026. New articles are not expected to be funded through the agreement until January 2027. A 20% APC discount may apply if alternative funding is available. Wiley hybrid journals are unaffected.",
-      "link": "https://libguides.csu.edu.au/OpenAccess/readandpublish"
+      "label": "Taylor & Francis Fully OA — not covered for 2027 submissions",
+      "detail": "For articles submitted from 1 January 2027, the CAUL agreement does not cover APCs in fully open access journals. If you submitted by 31 December 2026, check with the Library about transitional coverage. Eligible hybrid journals are unaffected.",
+      "link": "https://caul.libguides.com/read-and-publish/taylor-and-francis"
     },
     "Springer|Fully Open Access": {
       "status": "ok",

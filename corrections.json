@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_updated": "2026-09-18",
+    "last_updated": "2026-12-15",
     "purpose": "Manual CSU agreement and publisher-status corrections that override source datasets."
   },
   "by_issn": {
@@ -12,13 +12,10 @@
       "_note": "Rural and Remote Health may charge an APC for articles submitted after 1 July 2026."
     },
     "0022-2615": {
-      "Eligible": "Yes",
+      "Eligible": "N/A",
       "CSU Discount": "",
-      "Agreement": "Microbiology Society",
-      "Publisher Name": "Microbiology Society",
-      "Journal Type": "Hybrid",
-      "Free to Publish": "Yes — CSU Agreement",
-      "_note": "CSU publisher-direct agreement for Journal of Medical Microbiology."
+      "Agreement": "",
+      "_note": "CSU is not renewing its Journal of Medical Microbiology subscription and associated publishing agreement. Override the old eligibility in journals.json."
     }
   },
   "by_title": {}
